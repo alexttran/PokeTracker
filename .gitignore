@@ -1,0 +1,27 @@
+# --- Secrets ---
+.env
+.env.local
+
+# --- Java / Maven ---
+target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- Node / Vite ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS / IDE ---
+.DS_Store
+.idea/
+*.iml
+.vscode/
